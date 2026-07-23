@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CapriVita Alimentos - Produtos derivados de leite de cabra com qualidade artesanal, naturais e saudáveis.">
+    <title>CapriVita Alimentos | Qualidade da Fazenda</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <img src="img/logo_caprivita.png" alt="Logo CapriVita Alimentos">
+            </a>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#historia">Nossa História</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" aria-label="Minha Conta"><i class="fa-regular fa-user"></i></a>
+                <a href="#" class="cart-icon" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content-text">
+            <h1>Qualidade que nasce no campo, inovação que chega à sua mesa</h1>
+            <p>Transformamos o leite de cabra em produtos nutritivos e saborosos, desenvolvidos com tecnologia, sustentabilidade e compromisso com a excelência.</p>
+            <a href="#produtos" class="btn btn-primary">Conheça nossos produtos</a>
+        </div>
+    </section>
+
+       <!-- Seção de Produtos -->
+    <section id="produtos" class="produtos-section container">
+        <div class="section-title">
+            <h2>Nossos Produtos</h2>
+            <p>O melhor do leite de cabra direto para a sua mesa</p>
+        </div>
+        
+        <div class="produtos-grid">
+            <!-- Produto 1 -->
+            <div class="produto-card">
+                <div class="produto-img">
+                    <img src="img/iogurte_grego.jpeg" alt="Iogurte Grego de Leite de Cabra">
+                </div>
+                <div class="produto-info">
+                    <h3>Iogurte Grego de Leite de Cabra</h3>
+                    <p class="preco">R$ 20,00</p>
+                    <button class="btn btn-outline add-to-cart" data-name="Iogurte Grego">Comprar</button>
+                </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="produto-card">
+                <div class="produto-img">
+                    <img src="img/isopro.png" alt="Bebida Isotônica de Leite de Cabra">
+                </div>
+                <div class="produto-info">
+                    <h3>Bebida Isotônica de Leite de Cabra</h3>
+                    <p class="preco">R$ 45,90</p>
+                    <button class="btn btn-outline add-to-cart" data-name="Bebida Isotônica">Comprar</button>
+                </div>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="produto-card">
+                <div class="produto-img">
+                    <img src="img/iogurte_natural.jpeg" alt="Iogurte Natural de Leite de Cabra">
+                </div>
+                <div class="produto-info">
+                    <h3>Iogurte Natural de Leite de Cabra</h3>
+                    <p class="preco">R$ 22,00</p>
+                    <button class="btn btn-outline add-to-cart" data-name="Iogurte Natural">Comprar</button>
+                </div>
+            </div>
+
+            <!-- Produto 4 -->
+            <div class="produto-card">
+                <div class="produto-img">
+                    <img src="img/cajeta.jpeg" alt="Cajeta">
+                </div>
+                <div class="produto-info">
+                    <h3>Cajeta de Leite de Cabra</h3>
+                    <p class="preco">R$ 22,00</p>
+                    <button class="btn btn-outline add-to-cart" data-name="Cajeta">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="beneficios-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que escolher a CapriVita Alimentos?</h2>
+            </div>
+            <div class="beneficios-grid">
+                <div class="beneficio-item">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h4>Leite Selecionado</h4>
+                    <p>Leite de cabra proveniente de rebanhos selecionados, garantindo qualidade desde a matéria-prima.</p>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <h4>Rico em Nutrientes</h4>
+                    <p>Produtos com alto teor de proteínas, cálcio e vitaminas, contribuindo para uma alimentação equilibrada.</p>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <h4>Produção Sustentável</h4>
+                    <p>Valorizamos a caprinocultura regional e adotamos práticas que promovem o desenvolvimento sustentável.</p>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fa-solid fa-seedling"></i>
+                    <h4>Ingredientes Naturais</h4>
+                    <p>Ingredientes cuidadosamente selecionados para preservar o sabor, a qualidade e as características naturais dos produtos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nossa História -->
+    <section id="historia" class="historia-section container">
+        <div class="historia-content">
+            <h2>Nossa História</h2>
+            <p>A <strong>CapriVita Alimentos</strong> nasceu no Cariri Paraibano com o propósito de valorizar a caprinocultura regional, transformando o leite de cabra em produtos de alta qualidade e elevado valor nutricional. Inspirada na tradição dos produtores locais e na crescente demanda por alimentos saudáveis, a empresa une tecnologia, inovação e rigoroso controle de qualidade para oferecer soluções que atendam às necessidades do mercado e dos consumidores.</p>
+            <p>Atualmente, a CapriVita produz a Cajeta, o Iogurte Natural, o Iogurte Grego e a bebida isotônica IsoPro, desenvolvida a partir do soro de leite de cabra, promovendo o aproveitamento sustentável da matéria-prima. Com compromisso com a qualidade, a sustentabilidade e o desenvolvimento regional, a empresa busca fortalecer a cadeia produtiva do leite caprino e levar aos consumidores produtos que unem sabor, nutrição e confiança.</p>
+        </div>
+        <div class="historia-img">
+            <img src="img/logo_caprivita.png" alt="Fazenda CapriVita">
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="depoimentos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>O que dizem nossos clientes</h2>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Os produtos da CapriVita mudaram minha alimentação. O iogurte natural é leve, não me causa intolerância e tem um sabor incrível!"</p>
+                    <h4>— Nauã Brito, Nutricionista</h4>
+                </div>
+                <div class="depoimento-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"O queijo temperado é o destaque das reuniões aqui em casa. Dá para sentir o cuidado e a qualidade premium em cada pedaço."</p>
+                    <h4>— Carlos E., Chef de Cozinha</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contato -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="img/logo_branca.png" alt="Logo CapriVita" class="footer-logo">
+                <p>Nutrição Natural com a Qualidade da Fazenda.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#historia">Nossa História</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p><i class="fa-solid fa-envelope"></i> contato@caprivita.com.br</p>
+                <p><i class="fa-solid fa-phone"></i> (11) 4002-8922</p>
+                <p><i class="fa-solid fa-location-dot"></i> Rua Francisco Badico Rafael, 41- Sumé/PB</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CapriVita Alimentos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Notificação de Carrinho (Toast) -->
+    <div id="toast" class="toast">Produto adicionado ao carrinho!</div>
+
+    <!-- POP-UP DO CARRINHO (MODAL) -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-popup">
+            <div class="cart-header">
+                <h2>Seu Carrinho</h2>
+                <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="cart-items" id="cart-items">
+                <!-- Os itens vão aparecer aqui -->
+                <p class="empty-cart">Seu carrinho está vazio.</p>
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">R$ 0,00</span>
+                </div>
+                <button class="btn btn-primary w-100">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
